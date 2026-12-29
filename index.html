@@ -69,7 +69,7 @@
     flex-wrap: wrap; gap: 14px;
     padding: 18px 4px 14px;
     border-bottom: 1.5px dashed var(--line);
-    margin-bottom: 34px;
+    margin-bottom: 24px;
   }
   .nav-links { display: flex; gap: 26px; flex-wrap: wrap; }
   .nav-links a {
@@ -96,6 +96,34 @@
     cursor: pointer; transition: background 0.2s;
   }
   .search-box button:hover { background: var(--orange-deep); }
+
+  /* ========== 视频跳转入口 Banner 卡片（已提至导航栏下方） ========== */
+  .video-entry-card {
+    display: flex; align-items: center; justify-content: space-between;
+    flex-wrap: wrap; gap: 20px;
+    background: var(--paper);
+    border: 1.5px dashed var(--orange);
+    border-radius: 18px;
+    padding: 24px 30px;
+    margin-top: 6px;
+    margin-bottom: 42px;
+    box-shadow: 0 6px 20px rgba(120,90,50,0.08);
+    text-decoration: none; color: inherit;
+    transition: all 0.25s;
+  }
+  .video-entry-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 28px rgba(232,135,74,0.18);
+    background: #fff9ec;
+  }
+  .video-entry-left h3 { font-size: 20px; margin-bottom: 6px; color: var(--brown); }
+  .video-entry-left p { font-size: 13.5px; color: var(--brown-soft); }
+  .video-entry-btn {
+    background: var(--orange); color: #fff; padding: 11px 26px;
+    border-radius: 24px; font-size: 14.5px; font-weight: 600;
+    display: inline-flex; align-items: center; gap: 8px;
+    box-shadow: 0 4px 12px rgba(232,135,74,0.3);
+  }
 
   /* ========== 通用标题 ========== */
   .sec-head {
@@ -203,33 +231,6 @@
     font-size: 13.5px; margin-top: 6px;
   }
 
-  /* ========== 视频跳转入口 Banner 卡片 ========== */
-  .video-entry-card {
-    display: flex; align-items: center; justify-content: space-between;
-    flex-wrap: wrap; gap: 20px;
-    background: var(--paper);
-    border: 1.5px dashed var(--orange);
-    border-radius: 18px;
-    padding: 26px 30px;
-    margin-bottom: 50px;
-    box-shadow: 0 6px 20px rgba(120,90,50,0.08);
-    text-decoration: none; color: inherit;
-    transition: all 0.25s;
-  }
-  .video-entry-card:hover {
-    transform: translateY(-4px);
-    box-shadow: 0 12px 28px rgba(232,135,74,0.18);
-    background: #fff9ec;
-  }
-  .video-entry-left h3 { font-size: 20px; margin-bottom: 6px; color: var(--brown); }
-  .video-entry-left p { font-size: 13.5px; color: var(--brown-soft); }
-  .video-entry-btn {
-    background: var(--orange); color: #fff; padding: 11px 26px;
-    border-radius: 24px; font-size: 14.5px; font-weight: 600;
-    display: inline-flex; align-items: center; gap: 8px;
-    box-shadow: 0 4px 12px rgba(232,135,74,0.3);
-  }
-
   /* ========== 底部 ========== */
   footer {
     border-top: 1.5px dashed var(--line);
@@ -303,6 +304,17 @@
       <a href="#about">关于作品</a>
     </div>
   </nav>
+</div>
+
+<!-- ========== 视频播放页跳转入口（已提到导航栏正下方） ========== -->
+<div class="wrap" id="videos">
+  <a class="video-entry-card reveal" href="videos.html">
+    <div class="video-entry-left">
+      <h3>🎬 进入《小星的故事》视频播放页</h3>
+      <p>包含引言、第一集、互动第二集 · 每个视频播放结束后自动呈现选择题思考题</p>
+    </div>
+    <span class="video-entry-btn">立即观看 →</span>
+  </a>
 </div>
 
 <!-- ========== 角色介绍 ========== -->
@@ -437,23 +449,6 @@
       <div class="quote">“买之前问自己一句：我真的需要吗？”</div>
     </div>
   </div>
-</div>
-
-<!-- ========== 视频播放页跳转入口（主页不放视频展示网格） ========== -->
-<div class="wrap" id="videos">
-  <div class="sec-head reveal">
-    <h2>视频观看入口</h2>
-    <span class="sub">点击进入独立播放页 · 看完动画做选择题</span>
-  </div>
-  <hr class="divider">
-
-  <a class="video-entry-card reveal" href="videos.html">
-    <div class="video-entry-left">
-      <h3>🎬 进入《小星的故事》视频播放页</h3>
-      <p>包含引言、第一集、第二集 · 每个视频播放结束后自动呈现选择题思考题</p>
-    </div>
-    <span class="video-entry-btn">立即观看 →</span>
-  </a>
 </div>
 
 <!-- ========== 底部 ========== -->
